@@ -4,7 +4,7 @@ import CookieBanner, { CookiePreferencesLink } from '@/components/CookieBanner'
 
 const LAST_UPDATED = '6 de novembro de 2026'
 const CONTACT_EMAIL = 'lucas.ribeiro.araujo000@gmail.com'
-const WHATSAPP_DISPLAY = '(11) 96501-9133'
+const WHATSAPP_DISPLAY = '(11) 92171-3484'
 
 const sections = [
   { id: 'quem-somos', title: '1. Quem é o responsável pelos seus dados' },
@@ -224,7 +224,7 @@ export default function PrivacyPolicy() {
               <p>Dúvidas sobre esta política ou sobre seus dados? Fale com a gente:</p>
               <List items={[
                 <>E-mail: <a className="link font-medium" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></>,
-                <>WhatsApp: <a className="link font-medium" href="https://wa.me/5511965019133" target="_blank" rel="noopener noreferrer">{WHATSAPP_DISPLAY}</a></>,
+                <>WhatsApp: <a className="link font-medium" href="https://wa.me/5511921713484" target="_blank" rel="noopener noreferrer">{WHATSAPP_DISPLAY}</a></>,
               ]} />
             </Section>
           </article>
