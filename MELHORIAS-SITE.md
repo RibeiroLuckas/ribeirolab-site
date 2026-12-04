@@ -6,7 +6,7 @@ Aumentar a confiança do visitante, deixar a proposta mais clara e transformar o
 
 ## Prioridade 1: conversão e contato
 
-- Corrigir o link do WhatsApp para usar o mesmo número exibido na página: `(11) 96501-9133`.
+- Corrigir o link do WhatsApp para usar o mesmo número exibido na página: `(11) 92171-3484`.
 - Fazer o formulário funcionar, enviando a mensagem para o WhatsApp ou para o e-mail profissional.
 - Adicionar validação dos campos obrigatórios.
 - Exibir uma mensagem de sucesso após o envio.

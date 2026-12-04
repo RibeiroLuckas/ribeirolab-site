@@ -7,7 +7,7 @@ import { content, type Content, type Lang } from '@/content'
 // ---------------------------------------------------------------------------
 // Contatos — edite aqui. Os textos ficam em src/content.ts
 // ---------------------------------------------------------------------------
-const WHATSAPP_NUMBER = '5511965019133'
+const WHATSAPP_NUMBER = '5511921713484'
 const EMAIL = 'lucas.ribeiro.araujo000@gmail.com'
 const LINKEDIN = 'https://www.linkedin.com/in/lucasribeirodesenvolvedor/'
 const GITHUB = 'https://github.com/RibeiroLuckas/'
